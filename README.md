@@ -1,7 +1,7 @@
 # getIconAssociations
 
 `getIconAssociations.js` generates folder name associations for the
-[Charmed Icons](https://marketplace.visualstudio.com/items?itemName=littensy.charmed-icons)
+[Charmed Icons](https://github.com/littensy/charmed-icons/tree/main)
 VS Code extension.
 
 It checks the project folder names and writes the matching Charmed Icons settings
